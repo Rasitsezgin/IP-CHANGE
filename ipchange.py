@@ -3,7 +3,7 @@ from os.path import isfile, basename
 from os import devnull, geteuid
 from sys import exit, stdout, stderr
 from atexit import register
-from argparse import ArgumentParser
+from argparse import ArgumentParser 
 from json import load
 from urllib.request import urlopen
 from urllib.error import URLError
